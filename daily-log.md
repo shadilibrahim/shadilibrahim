@@ -1,27 +1,27 @@
-# 📅 Daily Dev Log — Saturday, November 28 2026
+# 📅 Daily Dev Log — Sunday, November 29 2026
 
-> *Auto-generated at 15:27 UTC · Day **115** of consistent coding 🏆*
+> *Auto-generated at 15:29 UTC · Day **116** of consistent coding 🏆*
 
 ---
 
-## 🏗️ Architecture — Tip of the Day
+## 📦 Tooling — Tip of the Day
 
-> Code review is a conversation, not a judgement — be kind and specific.
+> Name variables after what they *mean*, not what they *are*.
 
 ---
 
 ## 💬 Quote of the Day
 
-> "Any fool can write code that a computer can understand. Good programmers write code that humans can understand."
+> "The best way to predict the future is to implement it."
 >
-> — **Martin Fowler**
+> — **David Heinemeier Hansson**
 
 ---
 
 ## 🗓️ Log
 
-- **Date**: 2026-11-28
-- **Streak**: 115 days 🏆
-- **Theme**: 🏗️ Architecture
+- **Date**: 2026-11-29
+- **Streak**: 116 days 🏆
+- **Theme**: 📦 Tooling
 
 _Keep building. Every line of code counts._ 🚀
