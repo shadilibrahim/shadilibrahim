@@ -1,27 +1,27 @@
-# 📅 Daily Dev Log — Sunday, November 29 2026
+# 📅 Daily Dev Log — Monday, November 30 2026
 
-> *Auto-generated at 15:29 UTC · Day **116** of consistent coding 🏆*
+> *Auto-generated at 19:04 UTC · Day **117** of consistent coding 🏆*
 
 ---
 
-## 📦 Tooling — Tip of the Day
+## 🧪 Testing — Tip of the Day
 
-> Name variables after what they *mean*, not what they *are*.
+> Step away when frustrated — ten minutes of fresh air is worth an hour of staring.
 
 ---
 
 ## 💬 Quote of the Day
 
-> "The best way to predict the future is to implement it."
+> "The function of good software is to make the complex appear to be simple."
 >
-> — **David Heinemeier Hansson**
+> — **Grady Booch**
 
 ---
 
 ## 🗓️ Log
 
-- **Date**: 2026-11-29
-- **Streak**: 116 days 🏆
-- **Theme**: 📦 Tooling
+- **Date**: 2026-11-30
+- **Streak**: 117 days 🏆
+- **Theme**: 🧪 Testing
 
 _Keep building. Every line of code counts._ 🚀
