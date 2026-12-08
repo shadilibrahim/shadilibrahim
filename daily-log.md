@@ -1,27 +1,27 @@
-# 📅 Daily Dev Log — Monday, December 07 2026
+# 📅 Daily Dev Log — Tuesday, December 08 2026
 
-> *Auto-generated at 19:10 UTC · Day **123** of consistent coding 🏆*
+> *Auto-generated at 18:15 UTC · Day **124** of consistent coding 🏆*
 
 ---
 
-## ⚡ Performance — Tip of the Day
+## 📖 Learning — Tip of the Day
 
-> DRY: Don't Repeat Yourself — but don't abstract too early either.
+> Use constants instead of magic numbers — names carry intent.
 
 ---
 
 ## 💬 Quote of the Day
 
-> "Deleted code is debugged code."
+> "Make it work, make it right, make it fast."
 >
-> — **Jeff Sickel**
+> — **Kent Beck**
 
 ---
 
 ## 🗓️ Log
 
-- **Date**: 2026-12-07
-- **Streak**: 123 days 🏆
-- **Theme**: ⚡ Performance
+- **Date**: 2026-12-08
+- **Streak**: 124 days 🏆
+- **Theme**: 📖 Learning
 
 _Keep building. Every line of code counts._ 🚀
